@@ -1,4 +1,4 @@
-AI Vuetify Adaptive Questionnaire - Quick Start
+Intelligent Disease Assessment Questionnaire - Quick Start
 -----------------------------------------------
 Files created under /src and package.json.
 This is a Vite + Vue 3 + Vuetify 3 project with a simple adaptive questionnaire
