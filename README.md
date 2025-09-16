@@ -1,5 +1,7 @@
 Intelligent Disease Assessment Questionnaire - Quick Start
 -----------------------------------------------
+This is an AI-powered disease assessment questionnaire with adaptive question flow using Vue + Vuetify + TensorFlow.js
+
 Files created under /src and package.json.
 This is a Vite + Vue 3 + Vuetify 3 project with a simple adaptive questionnaire
 that can optionally call OpenAI if you provide an API key at runtime.
